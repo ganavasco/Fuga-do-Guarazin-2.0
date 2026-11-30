@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://b23ywcfs34xyi" path="res://game/characters/idle_turista.gd" id="2_61ker"]
 [ext_resource type="Script" uid="uid://cucfvo5pdebbb" path="res://game/characters/run.gd" id="2_s88rh"]
 [ext_resource type="Script" uid="uid://dlx7vpx7rgj84" path="res://game/characters/jump_turista.gd" id="4_61ker"]
-[ext_resource type="Script" uid="uid://b7meqcnjbvd5c" path="res://game/characters/dash.gd" id="5_heiot"]
+[ext_resource type="Script" path="res://game/characters/dash.gd" id="5_heiot"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_heiot"]
 radius = 5.0
@@ -104,9 +104,6 @@ debug_color = Color(0.69686884, 0.49450928, 1.92523e-07, 0.41960785)
 [node name="DashTimer" type="Timer" parent="StateMachine/Dash" index="1" unique_id=1726751228]
 wait_time = 0.5
 one_shot = true
-
-[node name="LabelDebug" parent="." index="3" unique_id=966883024]
-visible = true
 
 [node name="AnimationPlayer" parent="." index="4" unique_id=2032388079]
 autoplay = &""

@@ -20,6 +20,11 @@ config/icon="res://icon.svg"
 GameMode="*uid://browo5er22q10"
 MainSingleton="*uid://ccbbmugo6x8su"
 
+[display]
+
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep_width"
+
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/TileMapDual/plugin.cfg")

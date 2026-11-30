@@ -2701,45 +2701,59 @@ zoom = Vector2(2, 2)
 [node name="Comida" parent="Itens" unique_id=1268355889 groups=["Item"] instance=ExtResource("12_bhwqd")]
 visible = false
 position = Vector2(296, 159)
+popup_scene = null
 
 [node name="Comida2" parent="Itens" unique_id=1091260749 groups=["Item"] instance=ExtResource("12_bhwqd")]
 position = Vector2(653, 129)
+popup_scene = null
 
 [node name="Comida3" parent="Itens" unique_id=709524289 groups=["Item"] instance=ExtResource("12_bhwqd")]
 position = Vector2(934, 227)
+popup_scene = null
 
 [node name="Comida4" parent="Itens" unique_id=1538101340 groups=["Item"] instance=ExtResource("12_bhwqd")]
 position = Vector2(1837, 106)
+popup_scene = null
 
 [node name="Comida6" parent="Itens" unique_id=360681491 groups=["Item"] instance=ExtResource("12_bhwqd")]
 position = Vector2(2555, 215)
+popup_scene = null
 
 [node name="Comida7" parent="Itens" unique_id=280314397 groups=["Item"] instance=ExtResource("12_bhwqd")]
 position = Vector2(3090, 192)
+popup_scene = null
 
 [node name="Comida8" parent="Itens" unique_id=1169729322 groups=["Item"] instance=ExtResource("12_bhwqd")]
 position = Vector2(3634, 160)
+popup_scene = null
 
 [node name="Comida9" parent="Itens" unique_id=1418839447 groups=["Item"] instance=ExtResource("12_bhwqd")]
 position = Vector2(4198, 237)
+popup_scene = null
 
 [node name="Comida10" parent="Itens" unique_id=1762479446 groups=["Item"] instance=ExtResource("12_bhwqd")]
 position = Vector2(4659, 157)
+popup_scene = null
 
 [node name="Comida11" parent="Itens" unique_id=26090840 groups=["Item"] instance=ExtResource("12_bhwqd")]
 position = Vector2(5012, 71)
+popup_scene = null
 
 [node name="Comida12" parent="Itens" unique_id=662408735 groups=["Item"] instance=ExtResource("12_bhwqd")]
 position = Vector2(5464, 148)
+popup_scene = null
 
 [node name="Comida13" parent="Itens" unique_id=920622532 groups=["Item"] instance=ExtResource("12_bhwqd")]
 position = Vector2(5930, 290)
+popup_scene = null
 
 [node name="Comida14" parent="Itens" unique_id=310700484 groups=["Item"] instance=ExtResource("12_bhwqd")]
 position = Vector2(6664, 25)
+popup_scene = null
 
 [node name="Comida5" parent="Itens" unique_id=141964910 groups=["Item"] instance=ExtResource("12_bhwqd")]
 position = Vector2(1375, 291)
+popup_scene = null
 
 [node name="WinArea" type="Area2D" parent="." unique_id=267329624]
 position = Vector2(6650, 84)
