@@ -14,6 +14,7 @@ func load_collectibles() -> void:
 
 
 func _on_exit_button_pressed() -> void:
+	SoundManager.play_button_sound()
 	visible = false
 
 

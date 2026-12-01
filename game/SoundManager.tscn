@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dtjoewrdol4wh"]
+
+[ext_resource type="Script" uid="uid://dbpa2mlci6txr" path="res://game/sound_manager.gd" id="1_hqkdb"]
+[ext_resource type="AudioStream" uid="uid://bni4jjk27qsim" path="res://assets/sound/sound_effects/Botão !!!!!.wav.wav" id="2_wchvk"]
+
+[node name="SoundManager" type="Node" unique_id=541491663]
+script = ExtResource("1_hqkdb")
+
+[node name="ButtonSFX" type="AudioStreamPlayer" parent="." unique_id=559855617]
+stream = ExtResource("2_wchvk")

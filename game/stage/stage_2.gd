@@ -20,6 +20,12 @@ signal win_signal
 @onready var win: Control = $CanvasLayer/Win
 @onready var river_data_layer: TileMapLayer = $Rio
 @onready var areas : Node2D = $TuristaAreas/Areas
+@onready var music : AudioStreamPlayer = $Music
+@onready var fire_sound: AudioStreamPlayer = $FireSound
+@onready var win_sfx: AudioStreamPlayer = $WinSFX
+@onready var lose_sfx: AudioStreamPlayer = $LoseSFX
+
+
 
 var update_pos : bool = false
 var time : float = 0.0
@@ -57,6 +63,8 @@ func _update_position(delta) -> void:
 
 func new_game() -> void:
 	win.hide()
+	music.play(0.0)
+	fire_sound.play(0.0)
 	estamina.value = 100.0
 	player.can_move = false
 	player.game_over_called = false
@@ -83,10 +91,13 @@ func new_game() -> void:
 	player.use_camera(true)
 
 func game_over() -> void:
-	print("game over")
+	#print("game over")
+	music.stop()
+	fire_sound.stop()
 	timer_estamina.stop()
 	game_over_label.show()
 	update_pos = false
+	lose_sfx.play()
 
 
 func _on_timer_timeout() -> void:
@@ -111,6 +122,9 @@ func _on_win_area_body_entered(body: Node2D) -> void:
 		player.use_camera(false)
 		stage_cam_final.enabled = true
 		anim.play("WaterFlood2")
+		await anim.animation_finished
+		fire_sound.stop()
+		win_sfx.play()
 
 func _on_continuar_pressed() -> void:
 	print("Continuar apertado")

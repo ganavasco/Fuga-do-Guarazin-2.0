@@ -114,6 +114,7 @@ vframes = 5
 [node name="Camera2D" type="Camera2D" parent="." unique_id=806368986]
 visible = false
 zoom = Vector2(3, 3)
+process_callback = 0
 position_smoothing_enabled = true
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1432854039]

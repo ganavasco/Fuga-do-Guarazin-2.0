@@ -6,6 +6,7 @@ var preferences = ConfigFile.new()
 
 
 func _on_exit_configs_pressed() -> void:
+	SoundManager.play_button_sound()
 	get_tree().paused = false
 	visible = false
 

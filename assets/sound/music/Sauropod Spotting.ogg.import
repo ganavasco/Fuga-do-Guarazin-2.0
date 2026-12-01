@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dlsmciiviu8xc"
+path="res://.godot/imported/Sauropod Spotting.ogg-07b1768cff927c9dcbd5e15c69841f14.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sound/music/Sauropod Spotting.ogg"
+dest_files=["res://.godot/imported/Sauropod Spotting.ogg-07b1768cff927c9dcbd5e15c69841f14.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
