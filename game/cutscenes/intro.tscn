@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://vbjxpi4hihuh"]
 
 [ext_resource type="Script" uid="uid://dy84lo51yk074" path="res://game/cutscenes/intro.gd" id="1_4x02e"]
-[ext_resource type="Texture2D" uid="uid://bm27yinxqewqe" path="res://assets/cutscenes/intro_turista.png" id="2_4kgca"]
+[ext_resource type="Texture2D" uid="uid://dynu883fen6u8" path="res://assets/intro.png" id="2_4kgca"]
 [ext_resource type="AudioStream" uid="uid://dgqc1sejjop7w" path="res://assets/bgm/intro.mp3" id="3_4kgca"]
 
 [sub_resource type="Animation" id="Animation_4x02e"]

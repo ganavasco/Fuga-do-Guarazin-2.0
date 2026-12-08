@@ -6,7 +6,7 @@ class_name Main
 @onready var intro_scene : PackedScene = preload("res://game/cutscenes/intro.tscn")
 @onready var stage2_scene : PackedScene = preload("res://game/stage/Stage_2.tscn")
 @onready var stage3_scene : PackedScene = preload("res://game/stage/Stage_3.tscn")
-
+@onready var ending1 : PackedScene = preload("res://game/cutscenes/ending.tscn")
 
 var main: Node
 var stage: Stage
@@ -47,3 +47,6 @@ func go_to_menu() -> void:
 
 func go_to_intro() -> void:
 	change_scene(intro_scene)
+
+func go_to_ending() -> void:
+	change_scene(ending1)

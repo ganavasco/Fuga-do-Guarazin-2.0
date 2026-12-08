@@ -24,7 +24,7 @@ signal win_signal
 @onready var fire_sound: AudioStreamPlayer = $FireSound
 @onready var win_sfx: AudioStreamPlayer = $WinSFX
 @onready var lose_sfx: AudioStreamPlayer = $LoseSFX
-
+@onready var obstacles_tile_map : UpdatableTileMap = $TileMapLayer3
 
 
 var update_pos : bool = false
@@ -55,6 +55,7 @@ func _update_position(delta) -> void:
 			intervalo = 0.2
 		else:
 			intervalo = 0.4
+		obstacles_tile_map.update_burn_line(fire_controler.global_position.x)
 		#print(fire_controler.position)
 		#index -= 1
 		#if index < 0:
@@ -78,6 +79,7 @@ func new_game() -> void:
 	game_over_label.hide()
 	player.use_camera(false)
 	stage_cam.enabled = true
+	obstacles_tile_map.update_burn_line(-INF)
 	anim.play("FIRE_IGNITING", 0.0)
 	await  anim.animation_finished
 	turista.enable_movement()
@@ -129,7 +131,7 @@ func _on_win_area_body_entered(body: Node2D) -> void:
 
 func _on_continuar_pressed() -> void:
 	print("Continuar apertado")
-	MainSingleton.go_to_stage_3()
+	MainSingleton.go_to_ending()
 
 func paint_river_chunk(area: Rect2i) -> void:
 	for x in range(area.position.x, area.end.x):
