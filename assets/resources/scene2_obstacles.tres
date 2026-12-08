@@ -8,6 +8,12 @@ tile_data = PackedInt32Array(65536, 655361, 8, 131072, 655361, 9, 1, 720897, 7, 
 [sub_resource type="TileMapPattern" id="TileMapPattern_cxbhd"]
 tile_data = PackedInt32Array(0, 983041, 7, 65536, 983041, 8, 1, 1048577, 7, 65537, 1048577, 8, 2, 1114113, 7, 65538, 1114113, 8, 131074, 1114113, 9, 196610, 1114113, 10, 262146, 1114113, 11, 3, 1179649, 7, 65539, 1179649, 8, 131075, 1179649, 9, 4, 1245185, 7, 65540, 1245185, 8, 131076, 1245185, 9)
 
+[sub_resource type="TileMapPattern" id="TileMapPattern_hp3ul"]
+tile_data = PackedInt32Array(0, 1048577, 6)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_f0vdc"]
+tile_data = PackedInt32Array(0, 1114113, 6)
+
 [sub_resource type="TileMapPattern" id="TileMapPattern_b3ttk"]
 tile_data = PackedInt32Array(0, 786433, 6, 1, 851969, 6, 2, 917505, 6)
 
@@ -19,6 +25,18 @@ tile_data = PackedInt32Array(0, 720897, 6)
 
 [sub_resource type="TileMapPattern" id="TileMapPattern_80qlc"]
 tile_data = PackedInt32Array(0, 655361, 6)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_2nx6w"]
+tile_data = PackedInt32Array(0, 655361, 5)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_hwbtc"]
+tile_data = PackedInt32Array(0, 720897, 5)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_edqu7"]
+tile_data = PackedInt32Array(0, 1048577, 5)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_m51a5"]
+tile_data = PackedInt32Array(0, 1114113, 5)
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cxbhd"]
 texture = ExtResource("1_hp3ul")
@@ -148,6 +166,12 @@ texture = ExtResource("1_hp3ul")
 7:17/0 = 0
 10:6/0 = 0
 10:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:5/0 = 0
+11:5/0 = 0
+16:5/0 = 0
+16:6/0 = 0
+17:6/0 = 0
+17:5/0 = 0
 
 [resource]
 physics_layer_0/collision_layer = 2
@@ -159,3 +183,9 @@ pattern_2 = SubResource("TileMapPattern_b3ttk")
 pattern_3 = SubResource("TileMapPattern_8akjm")
 pattern_4 = SubResource("TileMapPattern_u86ux")
 pattern_5 = SubResource("TileMapPattern_80qlc")
+pattern_6 = SubResource("TileMapPattern_2nx6w")
+pattern_7 = SubResource("TileMapPattern_hwbtc")
+pattern_8 = SubResource("TileMapPattern_edqu7")
+pattern_9 = SubResource("TileMapPattern_m51a5")
+pattern_10 = SubResource("TileMapPattern_hp3ul")
+pattern_11 = SubResource("TileMapPattern_f0vdc")
