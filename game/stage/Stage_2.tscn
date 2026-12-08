@@ -20,6 +20,7 @@
 [ext_resource type="AudioStream" uid="uid://c4tsmhcrvtgi5" path="res://assets/sound/music/Efeito sonoro fogo !!!!!.oga.ogg" id="18_atv4r"]
 [ext_resource type="AudioStream" uid="uid://d1ue247vjo21f" path="res://assets/sound/sound_effects/Vitória .wav.wav" id="18_b8c2t"]
 [ext_resource type="AudioStream" uid="uid://ctbqweaujimoh" path="res://assets/sound/sound_effects/Game over .wav.wav" id="19_atv4r"]
+[ext_resource type="Script" uid="uid://d3oqvadr83uv8" path="res://game/stage/pause_handler.gd" id="21_nes24"]
 
 [sub_resource type="Curve2D" id="Curve2D_7qvw6"]
 _data = {
@@ -2885,6 +2886,7 @@ theme_override_font_sizes/font_size = 64
 text = "Recomeçar"
 
 [node name="Win" type="Control" parent="CanvasLayer" unique_id=666109659]
+visible = false
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -2919,6 +2921,49 @@ vertical_alignment = 1
 layout_mode = 2
 theme_override_font_sizes/font_size = 64
 text = "Continuar"
+
+[node name="PauseWindow" type="Control" parent="CanvasLayer" unique_id=499233273]
+process_mode = 2
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/PauseWindow" unique_id=1535593946]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 400
+theme_override_constants/margin_top = 200
+theme_override_constants/margin_right = 400
+theme_override_constants/margin_bottom = 200
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/PauseWindow/MarginContainer" unique_id=535564036]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="Label" type="Label" parent="CanvasLayer/PauseWindow/MarginContainer/VBoxContainer" unique_id=846487640]
+layout_mode = 2
+theme_override_font_sizes/font_size = 128
+text = "Jogo Pausado"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Continuar" type="Button" parent="CanvasLayer/PauseWindow/MarginContainer/VBoxContainer" unique_id=1726468508]
+layout_mode = 2
+theme_override_font_sizes/font_size = 64
+text = "Continuar"
+
+[node name="MenuPrincipal" type="Button" parent="CanvasLayer/PauseWindow/MarginContainer/VBoxContainer" unique_id=463256096]
+layout_mode = 2
+theme_override_font_sizes/font_size = 64
+text = "Menu principal"
 
 [node name="NavigationRegion2D" type="NavigationRegion2D" parent="." unique_id=976254870]
 visible = false
@@ -3019,6 +3064,17 @@ volume_db = -5.0
 stream = ExtResource("19_atv4r")
 volume_db = -5.0
 
+[node name="PauseHandler" type="Node" parent="." unique_id=933163731 node_paths=PackedStringArray("pause_menu", "pause_timer")]
+process_mode = 3
+script = ExtResource("21_nes24")
+pause_menu = NodePath("../CanvasLayer/PauseWindow")
+pause_timer = NodePath("Timer")
+
+[node name="Timer" type="Timer" parent="PauseHandler" unique_id=61271732]
+process_mode = 3
+wait_time = 0.1
+one_shot = true
+
 [connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]
 [connection signal="GameOver" from="PlayerTopview" to="." method="game_over"]
 [connection signal="need_new_target" from="Turista" to="." method="update_tourist_target"]
@@ -3040,3 +3096,6 @@ volume_db = -5.0
 [connection signal="timeout" from="CanvasLayer/HUD/VBoxContainer/Timer" to="." method="_on_timer_timeout"]
 [connection signal="pressed" from="CanvasLayer/GameOver/MarginContainer/VBoxContainer/Button" to="." method="new_game"]
 [connection signal="pressed" from="CanvasLayer/Win/MarginContainer/VBoxContainer/Button" to="." method="_on_continuar_pressed"]
+[connection signal="button_up" from="CanvasLayer/PauseWindow/MarginContainer/VBoxContainer/Continuar" to="PauseHandler" method="_on_continuar_button_up"]
+[connection signal="button_up" from="CanvasLayer/PauseWindow/MarginContainer/VBoxContainer/MenuPrincipal" to="PauseHandler" method="_on_menu_principal_button_up"]
+[connection signal="timeout" from="PauseHandler/Timer" to="PauseHandler" method="_on_timer_timeout"]

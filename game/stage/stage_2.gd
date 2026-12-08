@@ -72,6 +72,7 @@ func new_game() -> void:
 	player.position = player_spawn.position
 	turista.position = turista_spawn.position
 	turista.disable_movement()
+	turista.activate_idle()
 	reset_items()
 	fire_controler.position = fire_spawn.position
 	game_over_label.hide()
@@ -146,4 +147,3 @@ func update_tourist_target() -> void:
 		if child.global_position.x > turista_x:
 			turista.update_target(child)
 			break
-			

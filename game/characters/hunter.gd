@@ -4,6 +4,7 @@ signal need_new_target
 
 @onready var run : TuristaRun = $StateMachine/Run
 @onready var idle : TuristaIdle = $StateMachine/Idle
+@onready var state_machine : StateMachineV2 = $StateMachine
 
 @export var target : Node2D
 @export var animation_p : AnimationPlayer
@@ -41,3 +42,6 @@ func start_chase() -> void:
 
 func _on_dash_dash_exit() -> void:
 	need_new_target.emit()
+	
+func activate_idle() -> void:
+	state_machine.reset()

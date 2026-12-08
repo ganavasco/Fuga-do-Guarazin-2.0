@@ -1,11 +1,11 @@
 extends Node
 class_name Main
 
-@onready var stage_scene = preload("res://game/stage/stage.tscn")
-@onready var main_menu_scene = preload("res://game/menus/main_menu.tscn")
-@onready var intro_scene = preload("res://game/cutscenes/intro.tscn")
-@onready var stage2_scene = preload("res://game/stage/Stage_2.tscn")
-@onready var stage3_scene = preload("res://game/stage/Stage_3.tscn")
+@onready var stage_scene : PackedScene = preload("res://game/stage/stage.tscn")
+@onready var main_menu_scene : PackedScene = preload("res://game/menus/main_menu.tscn")
+@onready var intro_scene : PackedScene = preload("res://game/cutscenes/intro.tscn")
+@onready var stage2_scene : PackedScene = preload("res://game/stage/Stage_2.tscn")
+@onready var stage3_scene : PackedScene = preload("res://game/stage/Stage_3.tscn")
 
 
 var main: Node
@@ -33,6 +33,8 @@ func change_scene(new_scene: PackedScene) -> void:
 func on_button_pressed()->void:
 	button_sound.play()
 
+func go_to_main_menu() -> void:
+	change_scene(main_menu_scene)
 
 func go_to_stage() -> void:
 	change_scene(stage2_scene)

@@ -41,3 +41,6 @@ func on_child_transitioned(state, new_state_name):
 	#Entra no novo estado
 	new_state.Enter()
 	current_state = new_state
+
+func reset() -> void:
+	on_child_transitioned(current_state, "Idle")
